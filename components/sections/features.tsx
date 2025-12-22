@@ -10,7 +10,7 @@ const items = [
 
 export function Features() {
   return (
-    <section id="como-funciona" className="mt-24">
+    <section id="como-funciona" className="pt-24">
       <h2 className="text-center text-3xl font-extrabold tracking-tight md:text-4xl">
         O assistente de IA perfeito para gerar <span className="text-grad">cortes de podcast e lives</span>
       </h2>
